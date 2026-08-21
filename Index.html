@@ -1,0 +1,1509 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1">
+<meta name="theme-color" content="#08130f">
+<title>عید میلاد النبی ﷺ مبارک 2026 🌙</title>
+<meta name="description" content="محبت اور دعاؤں کے ساتھ عید میلاد النبی ﷺ کی خوبصورت ذاتی مبارکباد۔">
+<meta property="og:title" content="عید میلاد النبی ﷺ مبارک 2026 🌙">
+<meta property="og:description" content="محبت اور دعاؤں کے ساتھ عید میلاد النبی ﷺ کی خوبصورت ذاتی مبارکباد۔">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400..700&family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --emerald-deep:#07130f;
+    --emerald:#0d251c;
+    --emerald-glow:#164a35;
+    --gold:#d4af6a;
+    --gold-bright:#f3d999;
+    --gold-soft:#b8935a;
+    --ivory:#f4ecd8;
+    --bronze:#7a5a34;
+    --safe-t:env(safe-area-inset-top, 0px);
+    --safe-b:env(safe-area-inset-bottom, 0px);
+    --safe-l:env(safe-area-inset-left, 0px);
+    --safe-r:env(safe-area-inset-right, 0px);
+  }
+
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+  html,body{
+    margin:0;padding:0;width:100%;min-height:100%;
+    background:var(--emerald-deep);
+    overflow-x:hidden;
+    font-family:'Noto Nastaliq Urdu','Amiri','Cormorant Garamond',serif;
+    color:var(--ivory);
+  }
+  .heading, .title-main, .sender-name, .greeting-line, .dua-box,
+  .name-preview, p.sub, .closing-line, .eyebrow{
+    padding-top:.28em;
+    padding-bottom:.2em;
+  }
+  body{
+    min-height:100vh;
+    min-height:100dvh;
+  }
+  .latin, [data-latin]{
+    font-family:'Cormorant Garamond','Noto Nastaliq Urdu',serif;
+  }
+
+  button, input{ font-family:inherit; }
+  button{ cursor:pointer; }
+
+  #stage{
+    position:relative;
+    width:100%;
+    min-height:100vh;
+    min-height:100dvh;
+    overflow-x:hidden;
+    overflow-y:visible;
+    padding-top:var(--safe-t);
+    padding-bottom:var(--safe-b);
+    padding-left:var(--safe-l);
+    padding-right:var(--safe-r);
+  }
+
+  /* ---------- Background scene ---------- */
+  #scene{
+    position:fixed;
+    inset:0;
+    z-index:0;
+    background:
+      radial-gradient(ellipse 120% 70% at 50% 0%, #17352655 0%, transparent 60%),
+      linear-gradient(180deg,#0a1c15 0%, #07130f 45%, #050f0b 100%);
+    overflow:hidden;
+  }
+  #scene svg{position:absolute;inset:0;width:100%;height:100%;}
+
+  .haze{
+    position:absolute;left:0;right:0;bottom:0;height:45%;
+    background:linear-gradient(180deg, transparent 0%, #0a2018cc 70%, #050f0b 100%);
+    pointer-events:none;
+  }
+
+  .pattern-corner{
+    position:absolute;
+    width:46vmin;height:46vmin;
+    opacity:.16;
+    pointer-events:none;
+    animation:patternTurn 140s linear infinite;
+    transform-origin:center;
+  }
+  .pattern-corner.tl{top:-14vmin;left:-14vmin;}
+  .pattern-corner.br{bottom:-14vmin;right:-14vmin;animation-direction:reverse;}
+  @keyframes patternTurn{ from{transform:rotate(0deg);} to{transform:rotate(360deg);} }
+  @keyframes patternBreathe{ 0%,100%{opacity:.10;} 50%{opacity:.22;} }
+  .pattern-corner{ animation:patternTurn 140s linear infinite, patternBreathe 9s ease-in-out infinite; }
+
+  #particles{position:absolute;inset:0;pointer-events:none;}
+  .dust{
+    position:absolute;border-radius:50%;
+    background:radial-gradient(circle, var(--gold-bright) 0%, var(--gold) 55%, transparent 75%);
+    opacity:0;
+    will-change:transform,opacity;
+  }
+
+  /* ---------- Layout container for all screens ---------- */
+  .screen{
+    position:relative;
+    z-index:2;
+    min-height:100vh;
+    min-height:100dvh;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    padding:calc(7vh + var(--safe-t) + 14px) 6vw calc(7vh + var(--safe-b) + 14px);
+    text-align:center;
+    overflow:visible;
+  }
+  .hidden{display:none !important;}
+
+  /* ---------- Glass card ---------- */
+  .card{
+    position:relative;
+    width:100%;
+    max-width:460px;
+    padding:38px 26px 32px;
+    border-radius:22px;
+    background:linear-gradient(160deg, rgba(13,37,28,.72), rgba(6,17,13,.85));
+    border:1px solid rgba(212,175,106,.35);
+    box-shadow:0 20px 60px -20px #000a, inset 0 1px 0 rgba(255,255,255,.04);
+    backdrop-filter:blur(10px);
+    -webkit-backdrop-filter:blur(10px);
+    overflow:visible;
+  }
+  .card::before, .card::after{
+    content:"";
+    position:absolute;
+    width:34px;height:34px;
+    border:1px solid var(--gold);
+    opacity:.55;
+  }
+  .card::before{top:10px;left:10px;border-width:1px 0 0 1px;border-radius:8px 0 0 0;}
+  .card::after{bottom:10px;right:10px;border-width:0 1px 1px 0;border-radius:0 0 8px 0;}
+
+  .eyebrow{
+    font-family:'Cormorant Garamond',serif;
+    letter-spacing:.35em;
+    font-size:13px;
+    color:var(--gold-soft);
+    text-transform:uppercase;
+    margin-bottom:14px;
+  }
+
+  h1.heading{
+    font-size:clamp(29px,7.6vw,38px);
+    line-height:2;
+    margin:0 0 10px;
+    background:linear-gradient(180deg,var(--gold-bright),var(--gold) 55%,var(--bronze));
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+    text-shadow:0 0 26px rgba(212,175,106,.25);
+  }
+  p.sub{
+    font-family:'Cormorant Garamond',serif;
+    font-size:19px;
+    color:#d9cdb4cc;
+    margin:0 0 26px;
+    line-height:1.7;
+  }
+
+  /* ---------- Creator form ---------- */
+  .field{
+    position:relative;
+    margin-bottom:22px;
+    text-align:right;
+  }
+  .field label{
+    display:block;
+    font-size:14px;
+    color:var(--gold);
+    margin-bottom:8px;
+    letter-spacing:.02em;
+  }
+  .field input{
+    width:100%;
+    background:rgba(0,0,0,.25);
+    border:1px solid rgba(212,175,106,.4);
+    border-radius:12px;
+    padding:15px 16px;
+    font-size:19px;
+    color:var(--ivory);
+    outline:none;
+    transition:box-shadow .25s ease, border-color .25s ease;
+  }
+  .field input::placeholder{color:#9c9584;}
+  .field input:focus{
+    border-color:var(--gold-bright);
+    box-shadow:0 0 0 3px rgba(212,175,106,.18), 0 0 22px rgba(212,175,106,.25);
+  }
+  .field .err{
+    display:none;
+    color:#e8a97e;
+    font-size:12.5px;
+    margin-top:8px;
+  }
+
+  .btn-primary{
+    width:100%;
+    border:none;
+    border-radius:14px;
+    padding:16px 18px;
+    font-size:20px;
+    font-weight:600;
+    color:#12261c;
+    background:linear-gradient(135deg,var(--gold-bright),var(--gold) 60%,var(--gold-soft));
+    box-shadow:0 10px 30px -10px rgba(212,175,106,.55);
+    transition:transform .18s ease, box-shadow .18s ease, filter .18s ease;
+  }
+  .btn-primary:active{transform:scale(.97);}
+  .btn-primary:hover{filter:brightness(1.06);}
+
+  .btn-outline{
+    width:100%;
+    border:1px solid rgba(212,175,106,.55);
+    border-radius:14px;
+    padding:14px 18px;
+    font-size:18px;
+    color:var(--gold-bright);
+    background:rgba(212,175,106,.06);
+    margin-top:12px;
+    transition:background .2s ease, transform .18s ease;
+  }
+  .btn-outline:active{transform:scale(.97);}
+  .btn-outline:hover{background:rgba(212,175,106,.13);}
+
+  .btn-whatsapp{
+    display:flex;align-items:center;justify-content:center;gap:8px;
+    width:100%;
+    border:none;border-radius:14px;
+    padding:15px 18px;
+    font-size:19px;font-weight:600;
+    color:#fff;
+    background:linear-gradient(135deg,#28d16a,#189652);
+    box-shadow:0 10px 26px -10px rgba(24,150,82,.6);
+    margin-bottom:12px;
+    text-decoration:none;
+  }
+  .btn-whatsapp:active{transform:scale(.97);}
+
+  .name-preview{
+    margin:6px 0 22px;
+    line-height:1.9;
+    font-size:clamp(26px,8vw,34px);
+    background:linear-gradient(180deg,var(--gold-bright),var(--gold));
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    text-shadow:0 0 18px rgba(212,175,106,.3);
+    word-break:break-word;
+  }
+
+  .toast{
+    position:fixed;
+    left:50%;bottom:calc(28px + var(--safe-b));
+    transform:translateX(-50%) translateY(20px);
+    background:rgba(10,25,19,.95);
+    border:1px solid rgba(212,175,106,.5);
+    color:var(--gold-bright);
+    padding:12px 22px;
+    border-radius:30px;
+    font-size:14px;
+    opacity:0;
+    pointer-events:none;
+    transition:opacity .3s ease, transform .3s ease;
+    z-index:50;
+    max-width:88vw;
+    white-space:normal;
+    text-align:center;
+  }
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
+
+  /* ---------- Cinematic greeting screen ---------- */
+  #greetingScreen{ justify-content:flex-end; padding-bottom:8vh; }
+
+  .moon-wrap{
+    position:absolute;
+    top:8vh; left:50%; transform:translateX(-50%);
+    width:120px;height:120px;
+    opacity:0;
+    transition:opacity 2.2s ease, transform 2.2s ease;
+  }
+  .moon-wrap.show{opacity:1; transform:translateX(-50%) translateY(0);}
+
+  .mosque-wrap{
+    position:absolute;
+    bottom:0; left:0; right:0;
+    display:flex;justify-content:center;
+    opacity:0;
+    transform:translateY(30px);
+    transition:opacity 2.4s ease, transform 2.4s ease;
+    pointer-events:none;
+  }
+  .mosque-wrap.show{opacity:1;transform:translateY(0);}
+
+  .gold-rays{
+    position:absolute;
+    top:0;left:0;right:0;height:60%;
+    opacity:0;
+    transition:opacity 2.6s ease;
+    pointer-events:none;
+    mix-blend-mode:screen;
+  }
+  .gold-rays.show{opacity:.5;}
+
+  .reveal{
+    opacity:0;
+    transform:translateY(16px);
+    transition:opacity 1.1s ease, transform 1.1s ease;
+  }
+  .reveal.show{opacity:1;transform:translateY(0);}
+
+  .crescent-emoji{font-size:30px;margin-bottom:6px;filter:drop-shadow(0 0 10px rgba(212,175,106,.6));}
+
+  .title-main{
+    font-size:clamp(30px,8.5vw,46px);
+    line-height:2.1;
+    margin:2px 0 4px;
+    background:linear-gradient(180deg,#fff2cf,var(--gold-bright) 40%,var(--gold) 75%,var(--bronze));
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    text-shadow:0 0 30px rgba(243,217,153,.35);
+  }
+
+  .sender-block{margin:18px 0 10px;}
+  .sender-name{
+    font-size:clamp(28px,9.5vw,44px);
+    line-height:1.8;
+    font-weight:600;
+    background:linear-gradient(120deg,var(--gold-soft),var(--gold-bright) 35%,#fff5da 50%,var(--gold-bright) 65%,var(--gold-soft));
+    background-size:220% 100%;
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    text-shadow:0 0 24px rgba(243,217,153,.4);
+    word-break:break-word;
+    animation:shimmer 5s linear infinite;
+  }
+  @keyframes shimmer{ 0%{background-position:0% 0;} 100%{background-position:-220% 0;} }
+  .sender-by{
+    font-family:'Cormorant Garamond',serif;
+    font-size:16px;
+    color:var(--gold-soft);
+    margin-top:4px;
+  }
+
+  .greeting-line{
+    font-size:clamp(21px,6vw,26px);
+    line-height:2;
+    color:var(--ivory);
+    margin:4px 0;
+  }
+  .greeting-line.big{
+    font-size:clamp(24px,6.8vw,30px);
+    color:var(--gold-bright);
+  }
+
+  .dua-box{
+    margin-top:20px;
+    padding:16px 18px;
+    border-radius:14px;
+    border:1px solid rgba(212,175,106,.28);
+    background:rgba(212,175,106,.06);
+    font-size:17px;
+    line-height:2.1;
+    color:#e8dfc8;
+  }
+
+  .closing-line{
+    margin-top:18px;
+    font-family:'Cormorant Garamond',serif;
+    font-size:17px;
+    color:var(--gold-soft);
+  }
+
+  .cta-row{
+    margin-top:26px;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+    width:100%;
+    max-width:420px;
+  }
+  .btn-ghost{
+    width:100%;
+    border:1px solid rgba(212,175,106,.4);
+    border-radius:12px;
+    padding:13px;
+    font-size:17px;
+    color:var(--gold-bright);
+    background:rgba(0,0,0,.2);
+  }
+  .btn-ghost:active{transform:scale(.97);}
+
+  /* ---------- Like button ---------- */
+  .like-btn{
+    display:inline-flex;
+    align-items:center;
+    gap:9px;
+    border:1px solid rgba(212,175,106,.4);
+    border-radius:30px;
+    padding:11px 22px;
+    background:rgba(212,175,106,.07);
+    color:var(--gold-bright);
+    font-family:'Cormorant Garamond',serif;
+    font-size:16px;
+    font-weight:600;
+    margin:0 auto 8px;
+    box-shadow:0 6px 18px -8px rgba(0,0,0,.4);
+    transition:transform .18s ease, background .2s ease, border-color .2s ease, box-shadow .2s ease;
+  }
+  .like-btn:active{transform:scale(.93);}
+  .like-btn:hover:not(.liked){background:rgba(212,175,106,.13);}
+
+  .like-heart-svg{
+    flex-shrink:0;
+    transition:transform .35s cubic-bezier(.34,1.56,.64,1);
+  }
+  .like-heart-svg path{
+    fill:none;
+    stroke:var(--gold-bright);
+    stroke-width:1.6;
+    transition:fill .3s ease, stroke .3s ease;
+  }
+  .like-btn.liked{
+    background:rgba(212,175,106,.18);
+    border-color:var(--gold-bright);
+    box-shadow:0 8px 22px -8px rgba(212,175,106,.5);
+  }
+  .like-btn.liked .like-heart-svg path{
+    fill:url(#likeHeartFillGrad);
+    stroke:var(--gold-bright);
+  }
+  .like-btn.liked .like-heart-svg{
+    transform:scale(1.18);
+    animation:likePulse .45s ease;
+  }
+  .like-btn.liked{ cursor:default; }
+  .like-count{
+    font-size:14px;
+    color:var(--gold-soft);
+    min-width:1em;
+  }
+  @keyframes likePulse{
+    0%{transform:scale(1);}
+    45%{transform:scale(1.4);}
+    100%{transform:scale(1.18);}
+  }
+
+  /* ---------- Stats line ---------- */
+  .stat-line{
+    margin-top:14px;
+    font-family:'Cormorant Garamond',serif;
+    font-size:14px;
+    color:var(--gold-soft);
+    opacity:0;
+    max-height:0;
+    overflow:hidden;
+    transition:opacity .6s ease;
+  }
+  .stat-line.show{opacity:1;max-height:40px;}
+
+  /* ---------- Ad placeholder slot ---------- */
+  .ad-slot{
+    width:100%;
+    max-width:460px;
+    margin:20px auto 0;
+    min-height:64px;
+    border:1px dashed rgba(212,175,106,.25);
+    border-radius:12px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:rgba(255,255,255,.02);
+    position:relative;
+    padding:14px 10px 10px;
+    text-align:center;
+    overflow:hidden;
+  }
+  .ad-slot .ad-label{
+    position:absolute;
+    top:6px;left:10px;
+    font-family:'Cormorant Garamond',serif;
+    font-size:9.5px;
+    letter-spacing:.15em;
+    text-transform:uppercase;
+    color:rgba(212,175,106,.4);
+  }
+
+  /* ---------- Gift-box opening overlay ---------- */
+  #tapOverlay{
+    position:fixed;inset:0;z-index:40;
+    display:flex;flex-direction:column;align-items:center;
+    justify-content:flex-start;
+    overflow-y:auto;
+    -webkit-overflow-scrolling:touch;
+    background:radial-gradient(ellipse at 50% 40%, #0d251cee, #050f0bf5);
+    text-align:center;
+    padding:calc(var(--safe-t) + 9vh) 8vw calc(var(--safe-b) + 6vh);
+    transition:opacity .6s ease;
+  }
+  #tapOverlay.closing{opacity:0;pointer-events:none;}
+  #tapOverlay .eyebrow{margin-bottom:6px;flex-shrink:0;}
+  #tapOverlay p.gift-hint{
+    font-size:22px;
+    color:var(--ivory);
+    margin:6px 0 34px;
+    line-height:1.9;
+    padding-top:.28em;
+    flex-shrink:0;
+  }
+
+  .gift-btn{
+    border:none;
+    background:none;
+    padding:0;
+    width:250px;height:250px;
+    position:relative;
+    display:flex;align-items:center;justify-content:center;
+    animation:giftFloat 3s ease-in-out infinite;
+    flex-shrink:0;
+  }
+  .gift-btn:active{transform:scale(.95);}
+  @keyframes giftFloat{ 0%,100%{transform:translateY(0);} 50%{transform:translateY(-8px);} }
+  .gift-opened .gift-btn{ animation:none; }
+
+  .gift-btn svg{width:100%;height:100%;overflow:visible;filter:drop-shadow(0 8px 26px rgba(0,0,0,.5));}
+  #giftGlow{opacity:.55;transition:opacity .3s ease;}
+  .gift-btn:active #giftGlow{opacity:.9;}
+
+  #giftLid{ transform-origin:50% 100%; transition:transform .5s cubic-bezier(.34,1.56,.64,1), opacity .35s ease; }
+  #giftRibbonV, #giftRibbonH{ transition:opacity .25s ease; }
+  #giftBow{ transform-origin:50% 100%; transition:transform .45s cubic-bezier(.34,1.56,.64,1), opacity .3s ease; }
+  #giftBody{ transition:transform .35s ease .05s, opacity .5s ease .55s; transform-origin:50% 100%; }
+
+  .gift-opened #giftLid{ transform:translateY(-150px) rotate(-50deg) scale(.7); opacity:0; }
+  .gift-opened #giftBow{ transform:translateY(-175px) scale(.4) rotate(-60deg); opacity:0; }
+  .gift-opened #giftRibbonV, .gift-opened #giftRibbonH{ opacity:0; }
+  .gift-opened #giftBody{ transform:scale(1.08); opacity:0; }
+
+  /* ---------- Sparkler fountain ---------- */
+  #burstRays{ position:absolute; inset:0; pointer-events:none; z-index:1; overflow:visible; }
+  .spark{
+    position:absolute;
+    left:50%; top:48%;
+    width:4px; height:4px;
+    border-radius:50%;
+    background:var(--spark-color, var(--gold-bright));
+    box-shadow:0 0 7px 1.5px var(--spark-color, var(--gold-bright));
+    opacity:0;
+    pointer-events:none;
+    will-change:transform,opacity;
+  }
+
+  .burst-ring{
+    position:absolute;
+    left:50%;top:48%;
+    width:20px;height:20px;
+    margin:-10px 0 0 -10px;
+    border-radius:50%;
+    border:2px solid var(--gold-bright);
+    opacity:0;
+    pointer-events:none;
+  }
+  .gift-opened .burst-ring{ animation:ringExpand .8s ease-out forwards; }
+  @keyframes ringExpand{
+    0%{ opacity:.9; transform:scale(.2); }
+    100%{ opacity:0; transform:scale(9); }
+  }
+
+  .gift-flash{
+    position:absolute;inset:0;
+    background:radial-gradient(circle at 50% 40%, rgba(243,217,153,.95), transparent 62%);
+    opacity:0;
+    pointer-events:none;
+    z-index:41;
+  }
+  .gift-flash.flash{ animation:flashPulse .8s ease-out forwards; }
+  @keyframes flashPulse{ 0%{opacity:0;} 15%{opacity:.95;} 100%{opacity:0;} }
+
+  /* ---------- Audio toggle ---------- */
+  #audioToggle{
+    position:fixed;
+    left:calc(18px + var(--safe-l));
+    bottom:calc(18px + var(--safe-b));
+    z-index:30;
+    width:50px;height:50px;
+    border-radius:50%;
+    border:1px solid rgba(212,175,106,.5);
+    background:rgba(10,25,19,.75);
+    backdrop-filter:blur(6px);
+    display:flex;align-items:center;justify-content:center;
+    font-size:20px;
+    color:var(--gold-bright);
+    opacity:0;
+    transition:opacity .6s ease, transform .2s ease;
+  }
+  #audioToggle.show{opacity:1;}
+  #audioToggle:active{transform:scale(.9);}
+  #audioToggle.pulsing{animation:audioPulse 2.6s ease-in-out infinite;}
+  @keyframes audioPulse{ 0%,100%{box-shadow:0 0 0 rgba(212,175,106,0);} 50%{box-shadow:0 0 16px rgba(212,175,106,.45);} }
+
+  @media (prefers-reduced-motion: reduce){
+    *{animation-duration:.001ms !important; animation-iteration-count:1 !important; transition-duration:.2s !important;}
+    .sender-name{animation:none;}
+  }
+
+  @media (max-width:340px){
+    .card{padding:30px 18px 26px;}
+  }
+
+  /* ---------- Full Screen Ad Overlay ---------- */
+  #fullScreenAdOverlay {
+    display: none;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    z-index: 999999;
+    background: #000;
+  }
+  #fullScreenAdOverlay iframe {
+    width: 100%; height: 100%;
+    border: none;
+  }
+  #skipAdBtn {
+    position: absolute;
+    top: calc(20px + var(--safe-t));
+    right: calc(20px + var(--safe-r));
+    padding: 12px 24px;
+    background: rgba(0,0,0,0.8);
+    color: #fff;
+    border: 1px solid var(--gold-soft);
+    border-radius: 30px;
+    font-size: 16px;
+    font-family: inherit;
+    z-index: 1000000;
+    cursor: not-allowed;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(5px);
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ SMART LINK FULL SCREEN AD OVERLAY ============ -->
+<div id="fullScreenAdOverlay">
+  <button id="skipAdBtn" disabled>Skip in 30s</button>
+  <iframe id="adIframe" src=""></iframe>
+</div>
+
+<!-- ============ BACKGROUND SCENE ============ -->
+<div id="scene" aria-hidden="true">
+  <svg viewBox="0 0 100 100" preserveAspectRatio="none" id="starsSvg"></svg>
+  <div class="pattern-corner tl">
+    <svg viewBox="0 0 200 200"><use href="#islamicPattern"/></svg>
+  </div>
+  <div class="pattern-corner br">
+    <svg viewBox="0 0 200 200"><use href="#islamicPattern"/></svg>
+  </div>
+  <div id="particles"></div>
+  <div class="haze"></div>
+</div>
+
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <g id="islamicPattern" fill="none" stroke="#d4af6a" stroke-width="1">
+      <circle cx="100" cy="100" r="90"/>
+      <circle cx="100" cy="100" r="70"/>
+      <circle cx="100" cy="100" r="50"/>
+      <path d="M100 10 L100 190 M10 100 L190 100 M35 35 L165 165 M165 35 L35 165"/>
+      <path d="M100 20 L150 100 L100 180 L50 100 Z"/>
+      <path d="M100 40 L140 100 L100 160 L60 100 Z"/>
+    </g>
+    <linearGradient id="likeHeartFillGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f3d999"/>
+      <stop offset="100%" stop-color="#d4af6a"/>
+    </linearGradient>
+  </defs>
+</svg>
+
+<div id="stage">
+  <!-- ============ CREATOR SCREEN ============ -->
+  <section id="creatorScreen" class="screen hidden">
+    <div class="card">
+      <div class="eyebrow">عید میلاد النبی ﷺ &middot; ۲۰۲۶</div>
+      <h1 class="heading">اپنی خاص مبارکباد تیار کریں</h1>
+      <p class="sub">اپنا نام درج کریں اور اپنے دوستوں تک یہ خوبصورت پیغام پہنچائیں۔</p>
+      <div class="field">
+        <label for="nameInput">آپ کا نام</label>
+        <input id="nameInput" type="text" maxlength="60" placeholder="اپنا نام یہاں لکھیں" autocomplete="off" aria-label="آپ کا نام">
+        <div class="err" id="nameErr">براہ کرم اپنا نام درج کریں۔</div>
+      </div>
+      <button class="btn-primary" id="createBtn">✨ اپنی مبارکباد تیار کریں ✨</button>
+      <p class="stat-line created-count-line" id="createdStat" aria-live="polite"></p>
+    </div>
+    
+    <div class="ad-slot" aria-label="Advertisement">
+      <span class="ad-label">Advertisement</span>
+      <script>
+        atOptions = {
+          'key' : '853cff2f290860465825df78e271a625',
+          'format' : 'iframe',
+          'height' : 90,
+          'width' : 728,
+          'params' : {}
+        };
+      </script>
+      <script src="https://www.highperformanceformat.com/853cff2f290860465825df78e271a625/invoke.js"></script>
+    </div>
+  </section>
+
+  <!-- ============ PREVIEW / SHARE SCREEN ============ -->
+  <section id="previewScreen" class="screen hidden">
+    <div class="card">
+      <div class="eyebrow">تیار ہے</div>
+      <h1 class="heading" style="font-size:22px;">آپ کی مبارکباد تیار ہے ❤️</h1>
+      <div class="name-preview" id="previewName"></div>
+      <p class="sub" style="margin-bottom:20px;">بھیجنے سے پہلے اپنا تحفہ خود دیکھ لیں، پھر دوستوں کو بھیجیں۔</p>
+      <button class="btn-outline" id="viewBtn" style="margin-top:0;">👁️ مبارکباد دیکھیں</button>
+      <a class="btn-whatsapp" id="whatsappBtn" href="#" target="_blank" rel="noopener" style="margin-top:12px;">
+        <span>💚</span><span>واٹس ایپ پر بھیجیں</span>
+      </a>
+      <button class="btn-outline" id="copyBtn">🔗 لنک کاپی کریں</button>
+      <p class="stat-line created-count-line" id="createdStatPreview" aria-live="polite"></p>
+    </div>
+
+    <div class="ad-slot" aria-label="Advertisement">
+      <span class="ad-label">Advertisement</span>
+      <script>
+        atOptions = {
+          'key' : '853cff2f290860465825df78e271a625',
+          'format' : 'iframe',
+          'height' : 90,
+          'width' : 728,
+          'params' : {}
+        };
+      </script>
+      <script src="https://www.highperformanceformat.com/853cff2f290860465825df78e271a625/invoke.js"></script>
+    </div>
+  </section>
+
+  <!-- ============ CINEMATIC GREETING SCREEN ============ -->
+  <section id="greetingScreen" class="screen hidden">
+    <div class="moon-wrap" id="moonWrap">
+      <svg viewBox="0 0 120 120" width="100%" height="100%">
+        <defs>
+          <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#f3d999" stop-opacity=".55"/>
+            <stop offset="100%" stop-color="#f3d999" stop-opacity="0"/>
+          </radialGradient>
+          <linearGradient id="moonBody" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#fff6dd"/>
+            <stop offset="100%" stop-color="#e8c988"/>
+          </linearGradient>
+        </defs>
+        <circle cx="60" cy="60" r="55" fill="url(#moonGlow)"/>
+        <path d="M70 20 A40 40 0 1 0 70 100 A32 32 0 1 1 70 20 Z" fill="url(#moonBody)"/>
+      </svg>
+    </div>
+
+    <svg class="gold-rays" id="goldRays" viewBox="0 0 400 300" preserveAspectRatio="none">
+      <defs>
+        <linearGradient id="rayGrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#f3d999" stop-opacity=".5"/>
+          <stop offset="100%" stop-color="#f3d999" stop-opacity="0"/>
+        </linearGradient>
+      </defs>
+      <g fill="url(#rayGrad)">
+        <polygon points="200,0 160,300 180,300"/>
+        <polygon points="200,0 220,300 240,300"/>
+        <polygon points="200,0 100,300 130,300"/>
+        <polygon points="200,0 270,300 300,300"/>
+      </g>
+    </svg>
+
+    <div class="mosque-wrap" id="mosqueWrap">
+      <svg viewBox="0 0 400 180" width="100%" style="max-width:520px" preserveAspectRatio="xMidYMax meet">
+        <defs>
+          <linearGradient id="mosqueFade" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#0d251c"/>
+            <stop offset="100%" stop-color="#050f0b"/>
+          </linearGradient>
+          <radialGradient id="winLight" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#f3d999" stop-opacity=".9"/>
+            <stop offset="100%" stop-color="#f3d999" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <g fill="url(#mosqueFade)" stroke="#d4af6a" stroke-width="1" stroke-opacity=".5">
+          <rect x="130" y="70" width="140" height="90"/>
+          <path d="M130 70 Q200 10 270 70 Z"/>
+          <circle cx="200" cy="40" r="6" fill="#d4af6a" stroke="none"/>
+          <rect x="60" y="100" width="18" height="60"/>
+          <polygon points="60,100 78,100 69,80"/>
+          <circle cx="69" cy="72" r="4" fill="#d4af6a" stroke="none"/>
+          <rect x="322" y="100" width="18" height="60"/>
+          <polygon points="322,100 340,100 331,80"/>
+          <circle cx="331" cy="72" r="4" fill="#d4af6a" stroke="none"/>
+          <rect x="10" y="120" width="14" height="40"/>
+          <rect x="376" y="120" width="14" height="40"/>
+        </g>
+        <g fill="url(#winLight)">
+          <circle cx="175" cy="105" r="7"/>
+          <circle cx="200" cy="112" r="8"/>
+          <circle cx="225" cy="105" r="7"/>
+        </g>
+      </svg>
+    </div>
+
+    <div class="content-col" style="position:relative;z-index:3;width:100%;max-width:480px;">
+      <div class="reveal" id="r-title">
+        <div class="crescent-emoji">🌙</div>
+        <h1 class="title-main">عید میلاد النبی ﷺ</h1>
+      </div>
+      <div class="reveal sender-block" id="r-sender">
+        <div class="sender-name" id="senderNameEl"></div>
+        <div class="sender-by">کی طرف سے</div>
+      </div>
+      <div class="reveal" id="r-line1">
+        <p class="greeting-line">آپ کو اور آپ کے اہلِ خانہ کو</p>
+      </div>
+      <div class="reveal" id="r-line2">
+        <p class="greeting-line big">عید میلاد النبی ﷺ کی</p>
+      </div>
+      <div class="reveal" id="r-line3">
+        <p class="greeting-line big">دل کی گہرائیوں سے مبارکباد</p>
+      </div>
+      <div class="reveal dua-box" id="r-dua">
+        اللہ تعالیٰ آپ کی زندگی کو رحمت، برکت، خوشیوں، سکون اور سلامتی سے بھر دے۔ آمین۔
+      </div>
+      <div class="reveal closing-line" id="r-closing">محبت اور دعاؤں کے ساتھ ❤️</div>
+
+      <div class="reveal" id="r-like">
+        <button class="like-btn" id="likeBtn" aria-label="پسند کریں" aria-pressed="false">
+          <svg class="like-heart-svg" id="likeHeartSvg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+            <path id="likeHeartPath" d="M12 20.6c-.25 0-.5-.08-.7-.24C6.9 16.9 3.8 14.1 2.6 11.3 1.6 9 2.1 6.4 4 4.9c1.9-1.5 4.6-1.2 6.3.6l1.7 1.8 1.7-1.8c1.7-1.8 4.4-2.1 6.3-.6 1.9 1.5 2.4 4.1 1.4 6.4-1.2 2.8-4.3 5.6-8.7 9.1-.2.16-.45.24-.7.24z"/>
+          </svg>
+          <span class="like-label">پسند کریں</span>
+          <span class="like-count" id="likeCount"></span>
+        </button>
+        <p class="stat-line created-count-line" id="createdStatGreeting" aria-live="polite"></p>
+      </div>
+
+      <div class="reveal cta-row" id="r-cta">
+        <button class="btn-ghost" id="replayBtn">🔄 دوبارہ دیکھیں</button>
+        <button class="btn-ghost" id="createOwnBtn">🎁 اپنی مبارکباد بنائیں</button>
+      </div>
+
+      <p class="stat-line" id="viewedStat" aria-live="polite"></p>
+
+      <div class="reveal ad-slot" id="r-ad" aria-label="Advertisement">
+        <span class="ad-label">Advertisement</span>
+        <script>
+          atOptions = {
+            'key' : '853cff2f290860465825df78e271a625',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+          };
+        </script>
+        <script src="https://www.highperformanceformat.com/853cff2f290860465825df78e271a625/invoke.js"></script>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============ GIFT-BOX OPENING OVERLAY ============ -->
+<div id="tapOverlay" class="hidden">
+  <div class="gift-flash" id="giftFlash"></div>
+  <div class="eyebrow">🌙 آپ کے لیے ایک تحفہ</div>
+  <p class="gift-hint" id="giftHint">تحفہ کھولنے کے لیے اس پر ٹیپ کریں</p>
+  <div id="giftStage" style="position:relative;width:250px;height:250px;">
+  <div id="burstRays" aria-hidden="true"></div>
+  <button class="gift-btn" id="giftBtn" aria-label="تحفہ کھولیں">
+    <svg viewBox="0 0 200 200" id="giftSvg">
+      <defs>
+        <radialGradient id="giftGlowGrad" cx="50%" cy="55%" r="55%">
+          <stop offset="0%" stop-color="#f3d999" stop-opacity=".55"/>
+          <stop offset="100%" stop-color="#f3d999" stop-opacity="0"/>
+        </radialGradient>
+        <linearGradient id="giftBoxGrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#1c4a35"/>
+          <stop offset="100%" stop-color="#0d251c"/>
+        </linearGradient>
+        <linearGradient id="giftLidGrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#245c42"/>
+          <stop offset="100%" stop-color="#173c2b"/>
+        </linearGradient>
+      </defs>
+      <circle id="giftGlow" cx="100" cy="115" r="85" fill="url(#giftGlowGrad)"/>
+      <g id="giftBody">
+        <rect x="55" y="110" width="90" height="65" rx="6" fill="url(#giftBoxGrad)" stroke="#d4af6a" stroke-width="1.5"/>
+        <rect id="giftRibbonV" x="93" y="110" width="14" height="65" fill="#d4af6a" opacity=".9"/>
+      </g>
+      <g id="giftLid">
+        <rect x="48" y="92" width="104" height="24" rx="6" fill="url(#giftLidGrad)" stroke="#d4af6a" stroke-width="1.5"/>
+        <rect id="giftRibbonH" x="93" y="92" width="14" height="24" fill="#d4af6a" opacity=".9"/>
+        <g id="giftBow">
+          <path d="M100 92 C80 92 68 76 82 66 C92 60 100 74 100 84 C100 74 108 60 118 66 C132 76 120 92 100 92 Z" fill="#e8c988" stroke="#d4af6a" stroke-width="1.2"/>
+          <circle cx="100" cy="90" r="5" fill="#b8935a"/>
+        </g>
+      </g>
+    </svg>
+  </button>
+  </div>
+</div>
+
+<audio id="miladAudio" src="milad-song.mp3" preload="auto" loop></audio>
+<button id="audioToggle" aria-label="آواز آن یا آف کریں">🔊</button>
+<div class="toast" id="toast"></div>
+
+<!-- ============ JAVASCRIPT (Exactly as provided + Ad Overlay Logic) ============ -->
+<script>
+(function(){
+  "use strict";
+
+  var qs = function(id){ return document.getElementById(id); };
+  var reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---------------- URL param handling ---------------- */
+  function getSenderFromURL(){
+    try{
+      var params = new URLSearchParams(window.location.search);
+      var raw = params.get('from');
+      if(!raw) return null;
+      var decoded = decodeURIComponent(raw.replace(/\+/g,' '));
+      decoded = decoded.trim();
+      if(!decoded) return null;
+      if(decoded.length > 60) decoded = decoded.slice(0,60);
+      return decoded;
+    }catch(e){
+      return null;
+    }
+  }
+
+  function buildShareURL(name){
+    var base = window.location.origin + window.location.pathname;
+    return base + '?from=' + encodeURIComponent(name);
+  }
+
+  /* ---------------- Screen switching ---------------- */
+  var creatorScreen = qs('creatorScreen');
+  var previewScreen = qs('previewScreen');
+  var greetingScreen = qs('greetingScreen');
+
+  function showOnly(el){
+    [creatorScreen, previewScreen, greetingScreen].forEach(function(s){
+      if(s === el){ s.classList.remove('hidden'); } else { s.classList.add('hidden'); }
+    });
+  }
+
+  /* ---------------- Toast ---------------- */
+  var toastEl = qs('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------------- Creator flow ---------------- */
+  var nameInput = qs('nameInput');
+  var nameErr = qs('nameErr');
+  var createBtn = qs('createBtn');
+  var previewName = qs('previewName');
+  var whatsappBtn = qs('whatsappBtn');
+  var copyBtn = qs('copyBtn');
+  var viewBtn = qs('viewBtn');
+  var currentCreatedName = '';
+
+  createBtn.addEventListener('click', function(){
+    var val = nameInput.value.trim();
+    if(!val){
+      nameErr.style.display = 'block';
+      nameInput.focus();
+      return;
+    }
+    nameErr.style.display = 'none';
+    if(val.length > 60) val = val.slice(0,60);
+    currentCreatedName = val;
+
+    previewName.textContent = val;
+    var url = buildShareURL(val);
+
+    var waMsg = "🌙 عید میلاد النبی ﷺ مبارک 🌙\n\nآپ کے لیے ایک خاص مبارکباد ہے۔\nاس خوبصورت پیغام کو کھولنے کے لیے نیچے دیا گیا لنک دیکھیں۔\n\n" + url;
+    whatsappBtn.href = "https://wa.me/?text=" + encodeURIComponent(waMsg);
+
+    showOnly(previewScreen);
+    hitCreatedCounter();
+  });
+
+  copyBtn.addEventListener('click', function(){
+    var url = buildShareURL(currentCreatedName);
+    var done = function(){ showToast('لنک کاپی ہو گیا ✅'); };
+    var fail = function(){
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.focus(); ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        done();
+      }catch(e){
+        showToast('لنک کاپی نہیں ہو سکا');
+      }
+    };
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fail);
+    } else {
+      fail();
+    }
+  });
+
+  viewBtn.addEventListener('click', function(){
+    startGreeting(currentCreatedName, false);
+  });
+
+  qs('createOwnBtn').addEventListener('click', function(){
+    stopAudio();
+    resetGreetingUI();
+    nameInput.value = '';
+    nameErr.style.display = 'none';
+    // remove ?from= so a fresh visit doesn't reopen the old greeting
+    try{
+      var cleanUrl = window.location.origin + window.location.pathname;
+      window.history.replaceState({}, '', cleanUrl);
+    }catch(e){}
+    showOnly(creatorScreen);
+    showCreatedStat();
+  });
+
+  qs('replayBtn').addEventListener('click', function(){
+    resetGreetingUI();
+    playTimeline();
+  });
+
+  /* ---------------- Background: stars ---------------- */
+  function buildStars(){
+    var svg = qs('starsSvg');
+    var frag = document.createDocumentFragment();
+    var count = window.innerWidth < 480 ? 44 : 70;
+    for(var i=0;i<count;i++){
+      var c = document.createElementNS('http://www.w3.org/2000/svg','circle');
+      var x = Math.random()*100, y = Math.random()*55;
+      var r = (Math.random()*0.5 + 0.15).toFixed(2);
+      c.setAttribute('cx', x); c.setAttribute('cy', y); c.setAttribute('r', r);
+      c.setAttribute('fill', '#f3d999');
+      c.style.opacity = (Math.random()*0.5 + 0.2).toFixed(2);
+      if(!reducedMotion){
+        c.style.animation = 'starTwinkle ' + (2.5 + Math.random()*3.5).toFixed(1) + 's ease-in-out ' + (Math.random()*3).toFixed(1) + 's infinite';
+      }
+      frag.appendChild(c);
+    }
+    svg.appendChild(frag);
+    var styleTag = document.createElement('style');
+    styleTag.textContent = '@keyframes starTwinkle{0%,100%{opacity:.15;}50%{opacity:.9;}}';
+    document.head.appendChild(styleTag);
+  }
+
+  /* ---------------- Background: floating particles ---------------- */
+  var particleHost = qs('particles');
+  var particleCount = window.innerWidth < 480 ? 16 : 26;
+  function spawnParticle(){
+    if(reducedMotion) return;
+    var d = document.createElement('div');
+    d.className = 'dust';
+    var size = (Math.random()*3 + 1.5).toFixed(1);
+    d.style.width = size+'px'; d.style.height = size+'px';
+    d.style.left = (Math.random()*100)+'%';
+    d.style.bottom = '-10px';
+    var duration = (7 + Math.random()*8).toFixed(1);
+    var drift = (Math.random()*60 - 30).toFixed(0);
+    d.style.setProperty('--drift', drift+'px');
+    d.animate([
+      {transform:'translate(0,0)', opacity:0},
+      {transform:'translate(' + (drift*0.4) + 'px,-40vh)', opacity: (Math.random()*0.6+0.3), offset:0.5},
+      {transform:'translate(' + drift + 'px,-90vh)', opacity:0}
+    ], {duration: duration*1000, easing:'ease-in-out'});
+    particleHost.appendChild(d);
+    setTimeout(function(){ d.remove(); }, duration*1000);
+  }
+  function startParticles(){
+    if(reducedMotion) return;
+    for(var i=0;i<particleCount;i++){
+      setTimeout(spawnParticle, Math.random()*4000);
+    }
+    setInterval(spawnParticle, 900);
+  }
+
+  /* ---------------- Audio system ---------------- */
+  var audio = qs('miladAudio');
+  var audioToggle = qs('audioToggle');
+  var audioAvailable = true;
+  var audioFading = false;
+  var isMuted = false;
+
+  audio.addEventListener('error', function(){
+    audioAvailable = false;
+    audioToggle.classList.add('hidden');
+    showToast('🔇 آڈیو فائل نہیں ملی (milad-song.mp3)');
+  });
+
+  function fadeAudioTo(target, duration){
+    if(!audioAvailable) return;
+    audioFading = true;
+    var start = audio.volume;
+    var startTime = performance.now();
+    function step(now){
+      var t = Math.min(1, (now - startTime) / duration);
+      audio.volume = start + (target - start) * t;
+      if(t < 1){ requestAnimationFrame(step); } else { audioFading = false; }
+    }
+    requestAnimationFrame(step);
+  }
+
+  function tryPlayAudio(fadeDuration){
+    if(!audioAvailable) return Promise.reject();
+    audio.volume = 0;
+    var p = audio.play();
+    if(p && p.then){
+      return p.then(function(){
+        fadeAudioTo(0.7, fadeDuration || 3500);
+        audioToggle.classList.remove('hidden');
+        audioToggle.classList.add('show');
+      });
+    }
+    return Promise.resolve();
+  }
+
+  function stopAudio(){
+    try{
+      audio.pause();
+      audio.currentTime = 0;
+      audio.volume = 0;
+    }catch(e){}
+  }
+
+  audioToggle.addEventListener('click', function(){
+    if(isMuted){
+      audio.muted = false;
+      isMuted = false;
+      audioToggle.textContent = '🔊';
+      audioToggle.classList.remove('pulsing');
+    } else {
+      audio.muted = true;
+      isMuted = true;
+      audioToggle.textContent = '🔇';
+      audioToggle.classList.add('pulsing');
+    }
+  });
+
+  /* ---------------- Cinematic timeline ---------------- */
+  var revealIds = ['r-title','r-sender','r-line1','r-line2','r-line3','r-dua','r-closing','r-like','r-cta','r-ad'];
+  var senderNameEl = qs('senderNameEl');
+  var moonWrap = qs('moonWrap');
+  var mosqueWrap = qs('mosqueWrap');
+  var goldRays = qs('goldRays');
+  var timers = [];
+
+  function clearTimers(){
+    timers.forEach(clearTimeout);
+    timers = [];
+  }
+
+  function resetGreetingUI(){
+    clearTimers();
+    moonWrap.classList.remove('show');
+    mosqueWrap.classList.remove('show');
+    goldRays.classList.remove('show');
+    revealIds.forEach(function(id){ qs(id).classList.remove('show'); });
+  }
+
+  function at(sec, fn){
+    timers.push(setTimeout(fn, reducedMotion ? Math.min(sec*120, 400) : sec*1000));
+  }
+
+  function playTimeline(){
+    at(0.3, function(){ /* stars already present */ });
+    at(0.6, function(){ moonWrap.classList.add('show'); });
+    at(1.4, function(){ mosqueWrap.classList.add('show'); });
+    at(2.0, function(){ goldRays.classList.add('show'); });
+    at(2.4, function(){ qs('r-title').classList.add('show'); });
+    at(3.4, function(){ qs('r-sender').classList.add('show'); });
+    at(4.3, function(){ qs('r-line1').classList.add('show'); });
+    at(5.0, function(){ qs('r-line2').classList.add('show'); });
+    at(5.7, function(){ qs('r-line3').classList.add('show'); });
+    at(6.5, function(){ qs('r-dua').classList.add('show'); });
+    at(7.3, function(){ qs('r-closing').classList.add('show'); });
+    at(7.6, function(){ qs('r-like').classList.add('show'); });
+    at(7.8, function(){ qs('r-cta').classList.add('show'); });
+    at(8.3, function(){ qs('r-ad').classList.add('show'); });
+  }
+
+  /* ---------------- Gift-box opening: sparkler fountain ---------------- */
+  var giftStage = qs('giftStage');
+  var giftBtn = qs('giftBtn');
+  var burstRaysHost = qs('burstRays');
+  var sparkColors = ['#f3d999','#ffe9b8','#e8c988','#d4af6a','#fff2cf'];
+  var ringsBuilt = false;
+
+  function buildRings(){
+    if(ringsBuilt) return;
+    ringsBuilt = true;
+    for(var r=0;r<2;r++){
+      var ring = document.createElement('div');
+      ring.className = 'burst-ring';
+      ring.style.animationDelay = (r*0.1) + 's';
+      burstRaysHost.appendChild(ring);
+    }
+  }
+
+  function restartRings(){
+    burstRaysHost.querySelectorAll('.burst-ring').forEach(function(el){ el.style.animation = 'none'; });
+    void burstRaysHost.offsetWidth;
+    burstRaysHost.querySelectorAll('.burst-ring').forEach(function(el){ el.style.animation = ''; });
+  }
+
+  function spawnSpark(){
+    var s = document.createElement('div');
+    s.className = 'spark';
+    var size = (2.5 + Math.random()*3.5).toFixed(1);
+    s.style.width = size+'px'; s.style.height = size+'px';
+    s.style.setProperty('--spark-color', sparkColors[Math.floor(Math.random()*sparkColors.length)]);
+
+    var ang = Math.random()*Math.PI*2;
+    var dist = 70 + Math.random()*125;
+    var dx = Math.cos(ang)*dist;
+    var dyOut = Math.sin(ang)*dist*0.6 - 20;
+    var gravityDrop = 30 + Math.random()*40;
+    var dur = 550 + Math.random()*450;
+
+    burstRaysHost.appendChild(s);
+    var anim = s.animate([
+      { transform:'translate(-50%,-50%) translate(0px,0px) scale(1)', opacity:1 },
+      { transform:'translate(-50%,-50%) translate(' + (dx*0.6) + 'px,' + (dyOut) + 'px) scale(.9)', opacity:1, offset:0.35 },
+      { transform:'translate(-50%,-50%) translate(' + dx + 'px,' + (dyOut+gravityDrop) + 'px) scale(.3)', opacity:0 }
+    ], { duration: dur, easing:'cubic-bezier(.25,.55,.4,1)' });
+    anim.onfinish = function(){ s.remove(); };
+    setTimeout(function(){ if(s.parentNode) s.remove(); }, dur + 200);
+  }
+
+  var sparklerInterval = null;
+  function startSparklerFountain(totalMs){
+    var elapsed = 0;
+    var tick = 28;
+    for(var i=0;i<10;i++){ setTimeout(spawnSpark, Math.random()*80); }
+    sparklerInterval = setInterval(function(){
+      elapsed += tick;
+      var burstsThisTick = Math.random() < 0.7 ? 1 : 2;
+      for(var b=0;b<burstsThisTick;b++){ spawnSpark(); }
+      if(elapsed >= totalMs){
+        clearInterval(sparklerInterval);
+        sparklerInterval = null;
+      }
+    }, tick);
+  }
+
+  function playSparklerSound(totalMs){
+    try{
+      var Ctx = window.AudioContext || window.webkitAudioContext;
+      if(!Ctx) return;
+      var ctx = new Ctx();
+      var now = ctx.currentTime;
+      var master = ctx.createGain();
+      master.gain.value = 0.5;
+      master.connect(ctx.destination);
+
+      var whooshDur = 0.22;
+      var whooshBuf = ctx.createBuffer(1, ctx.sampleRate*whooshDur, ctx.sampleRate);
+      var wd = whooshBuf.getChannelData(0);
+      for(var i=0;i<wd.length;i++){ wd[i] = (Math.random()*2-1) * (1 - i/wd.length); }
+      var whoosh = ctx.createBufferSource();
+      whoosh.buffer = whooshBuf;
+      var whooshFilter = ctx.createBiquadFilter();
+      whooshFilter.type = 'highpass';
+      whooshFilter.frequency.value = 2200;
+      var whooshGain = ctx.createGain();
+      whooshGain.gain.setValueAtTime(0.4, now);
+      whooshGain.gain.exponentialRampToValueAtTime(0.001, now + whooshDur);
+      whoosh.connect(whooshFilter); whooshFilter.connect(whooshGain); whooshGain.connect(master);
+      whoosh.start(now); whoosh.stop(now + whooshDur);
+
+      var totalSec = totalMs / 1000;
+      var clickCount = Math.round(totalSec * 34);
+      for(var c=0;c<clickCount;c++){
+        var progress = c / clickCount;
+        var t = now + 0.1 + progress * (totalSec - 0.1);
+        var fade = 1 - progress*0.5;
+        var osc = ctx.createOscillator();
+        var g = ctx.createGain();
+        osc.type = 'triangle';
+        osc.frequency.value = 2200 + Math.random()*3200;
+        var vol = (0.05 + Math.random()*0.07) * fade;
+        g.gain.setValueAtTime(0, t);
+        g.gain.linearRampToValueAtTime(vol, t + 0.004);
+        g.gain.exponentialRampToValueAtTime(0.0008, t + 0.03 + Math.random()*0.04);
+        osc.connect(g); g.connect(master);
+        osc.start(t); osc.stop(t + 0.09);
+      }
+      setTimeout(function(){ try{ ctx.close(); }catch(e){} }, totalMs + 500);
+    }catch(e){ }
+  }
+
+  function openGiftBoxThen(callback){
+    buildRings();
+    restartRings();
+    var fountainMs = 1700;
+
+    requestAnimationFrame(function(){
+      giftStage.classList.add('gift-opened');
+      qs('giftFlash').classList.add('flash');
+    });
+    startSparklerFountain(fountainMs);
+    playSparklerSound(fountainMs);
+    tryPlayAudio(2600).catch(function(){});
+
+    setTimeout(function(){
+      qs('tapOverlay').classList.add('closing');
+      setTimeout(function(){
+        qs('tapOverlay').classList.add('hidden');
+        qs('tapOverlay').classList.remove('closing');
+        giftStage.classList.remove('gift-opened');
+        if(sparklerInterval){ clearInterval(sparklerInterval); sparklerInterval = null; }
+        callback();
+      }, 550);
+    }, fountainMs + 350);
+  }
+
+  function startGreeting(name, countAsView){
+    senderNameEl.textContent = name;
+    showOnly(greetingScreen);
+    resetGreetingUI();
+    qs('viewedStat').classList.remove('show');
+
+    var overlay = qs('tapOverlay');
+    overlay.classList.remove('hidden');
+    giftBtn.onclick = function(){
+      giftBtn.onclick = null;
+      openGiftBoxThen(function(){
+        playTimeline();
+        if(countAsView){ hitViewCounter(); }
+      });
+    };
+  }
+
+  /* ---------------- Global counters ---------------- */
+  var COUNTER_BASE = 'https://countapi.mileshilliard.com/api/v1/';
+  var COUNTER_PREFIX = 'eid_milad_nabi_2026_izfjvnwu9_';
+
+  function countApiGet(key, cb){
+    fetch(COUNTER_BASE + 'get/' + COUNTER_PREFIX + key)
+      .then(function(r){ return r.json(); })
+      .then(function(d){
+        var n = d ? Number(d.value) : NaN;
+        cb(isNaN(n) ? null : n);
+      })
+      .catch(function(){ cb(null); });
+  }
+  function countApiHit(key, cb){
+    fetch(COUNTER_BASE + 'hit/' + COUNTER_PREFIX + key)
+      .then(function(r){ return r.json(); })
+      .then(function(d){
+        var n = d ? Number(d.value) : NaN;
+        cb && cb(isNaN(n) ? null : n);
+      })
+      .catch(function(){ cb && cb(null); });
+  }
+  function formatCount(n){
+    if(n >= 1000){ return (n/1000).toFixed(n >= 10000 ? 0 : 1).replace(/\.0$/,'') + 'K'; }
+    return String(n);
+  }
+  function showCreatedStat(){
+    countApiGet('created', function(n){
+      if(n === null) return;
+      var text = '🎉 اب تک ' + formatCount(n) + ' لوگ اپنی مبارکباد بنا چکے ہیں';
+      document.querySelectorAll('.created-count-line').forEach(function(el){
+        el.textContent = text;
+        el.classList.add('show');
+      });
+    });
+  }
+  function hitCreatedCounter(){
+    countApiHit('created', function(){ showCreatedStat(); });
+  }
+  function hitViewCounter(){
+    countApiHit('views', function(n){
+      if(n === null) return;
+      var el = qs('viewedStat');
+      el.textContent = 'یہ پیغام ' + formatCount(n) + ' بار دیکھا جا چکا ہے 👁️';
+      el.classList.add('show');
+    });
+  }
+
+  /* ---------------- Like button ---------------- */
+  var LIKE_STORAGE_KEY = 'eidMiladLiked2026';
+  var likeBtn = qs('likeBtn');
+  var likeCountEl = qs('likeCount');
+
+  function hasAlreadyLiked(){
+    try{ return localStorage.getItem(LIKE_STORAGE_KEY) === '1'; }
+    catch(e){ return false; }
+  }
+  function rememberLiked(){
+    try{ localStorage.setItem(LIKE_STORAGE_KEY, '1'); }catch(e){}
+  }
+  function setLikeUI(liked, count){
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCountEl.textContent = (count !== null && count !== undefined) ? '(' + formatCount(count) + ')' : '';
+  }
+  function initLikeButton(){
+    var alreadyLiked = hasAlreadyLiked();
+    countApiGet('likes', function(n){
+      setLikeUI(alreadyLiked, n);
+    });
+    if(alreadyLiked){
+      likeBtn.disabled = true;
+    }
+  }
+  likeBtn.addEventListener('click', function(){
+    if(hasAlreadyLiked()) return;
+    rememberLiked();
+    likeBtn.disabled = true;
+    countApiHit('likes', function(n){
+      setLikeUI(true, n);
+    });
+    setLikeUI(true, null);
+  });
+
+  /* ---------------- Init ---------------- */
+  function init(){
+    buildStars();
+    startParticles();
+    initLikeButton();
+    showCreatedStat(); 
+
+    var senderFromURL = getSenderFromURL();
+    if(senderFromURL){
+      startGreeting(senderFromURL, true);
+    } else {
+      showOnly(creatorScreen);
+    }
+  }
+
+  if(document.readyState === 'loading'){
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+
+})();
+
+/* =========================================================
+   AD OVERLAY LOGIC (5 Sec Delay, 30 Sec Skip)
+   ========================================================= */
+(function(){
+  var adOverlay = document.getElementById('fullScreenAdOverlay');
+  var adIframe = document.getElementById('adIframe');
+  var skipAdBtn = document.getElementById('skipAdBtn');
+  var smartLinkUrl = 'https://www.effectivecpmnetwork.com/izfjvnwu9?key=b9879a1ab8b7b5266534c22b7e9e3de7';
+
+  // Wait 5 seconds before showing the Ad Overlay
+  setTimeout(function(){
+    adIframe.src = smartLinkUrl;
+    adOverlay.style.display = 'block';
+
+    var timeLeft = 30; // 30 Seconds Countdown
+    var skipTimer = setInterval(function(){
+      timeLeft--;
+      if(timeLeft > 0){
+        skipAdBtn.innerText = 'Skip in ' + timeLeft + 's';
+      } else {
+        // Countdown Finished - Enable Skip Button
+        clearInterval(skipTimer);
+        skipAdBtn.innerText = 'Skip Ad ⏭';
+        skipAdBtn.style.cursor = 'pointer';
+        skipAdBtn.disabled = false;
+        skipAdBtn.style.background = 'linear-gradient(135deg, #d4af6a, #b8935a)';
+        skipAdBtn.style.color = '#000';
+      }
+    }, 1000);
+  }, 5000); // 5000 milliseconds = 5 seconds delay
+
+  // When Skip Button is Clicked, hide overlay instantly and return to exactly where user was
+  skipAdBtn.addEventListener('click', function(){
+    if(!skipAdBtn.disabled){
+      adOverlay.style.display = 'none';
+      adIframe.src = ''; // Stop ad processing
+    }
+  });
+})();
+</script>
+</body>
+</html>
